@@ -1,1 +1,30 @@
+class Solution {
+public:
+    int numIslands(vector<vector<char>>& grid) {
+        //1 must be connected up down left or right to another 1 to count as 1 island, if only surrounded by 0 it it's own island
 
+        int i;
+        int j, k, l, m;
+        int rows = grid.size();
+        int col = 5;
+        //return rows;
+        int island_number = 0;
+
+        //for (i = 0; i < rows; i++){
+            //for(j = 0; j < )
+        //}
+
+        int count = 0;
+        for (i = 0; i < rows; i++){
+            for(j = 0; j < col; j++) {
+                if (grid[i][j] == '1'){
+                    if(grid[i][j+1] == '1'){
+                        count ++;
+                    }
+                }
+            }
+        }
+        return count;
+
+    }
+};
