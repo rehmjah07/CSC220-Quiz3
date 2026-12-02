@@ -28,3 +28,37 @@ public:
 
     }
 };
+//////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+for (i = 0; i < rows; i++){
+            for(j = 0; j < col; j++) {
+                if (grid[i][j] == '1'){
+                    if(i == 0 || j == 0){
+                        if(grid[i][j+1] == '1' || grid[i+1][j] == '1'){
+                            cout << i << j << " yes ";
+                            count ++;
+                        }
+                    }
+                    else if (i == rows - 1 || j == col - 1){
+                        if(i == rows - 1){
+                            if(grid[i][j+1] == '1' || grid[i-1][j] == '1'){
+                            cout << i << j << " yes ";
+                            count ++;
+                            }
+                        }
+                        else{
+                            if(grid[i][j-1] == '1' || grid[i+1][j] == '1'){
+                            cout << i << j << " yes ";
+                            count ++;
+                            }
+                        }
+                    }
+                    else{
+                        if(grid[i][j+1] == '1' || grid[i+1][j] == '1' || grid[i][j-1] == '1' || grid[i-1][j]){
+                            cout << i << j << " yes ";
+                            count ++;
+                        }
+                    }
+                }
+            }
+        }
